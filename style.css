@@ -6,7 +6,7 @@ body{
     height: 100vh; /* vh = altura total da tela (viewport height)*/
     width: 100vw; /*largura total da tela(viewport width)*/
 
-    background-image: url(img/background.jpg);
+    background-image: url(background.jpg);
     background-size: cover; /*Faz a imagem cobrir a tela toda*/
     background-position: center; /*Centraliza a img*/
     background-repeat: no-repeat; /*Evita que a img se repita*/
@@ -29,4 +29,5 @@ body{
     text-align: center;
     font-size: 1.5em; /*Aumenta a fonta de acordo com a largura da página*/
     border-radius: 8px; 
+
 }
